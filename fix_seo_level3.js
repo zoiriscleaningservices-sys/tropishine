@@ -14,7 +14,7 @@
 const fs   = require('fs');
 const path = require('path');
 
-const PHONE     = '(954) 530-0508';
+const PHONE     = '954-420-7218';
 const RATING    = '4.9';
 const REVIEWS   = '128';
 const SITE_URL  = 'https://www.tropishinecleaning.com';

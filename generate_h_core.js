@@ -106,7 +106,7 @@ function buildV3Hero(badge, titleHtml, desc, img, phrases = ["Flawless Execution
                     </div>
                     
                     <div data-aos="fade-up" data-aos-delay="300" class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                        <a href="tel:9545300508" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-sky-600 text-white font-black uppercase tracking-widest text-sm rounded-2xl hover:bg-sky-500 transition-all shadow-[0_0_30px_rgba(14,165,233,0.4)] hover:shadow-[0_0_40px_rgba(14,165,233,0.6)] transform hover:-translate-y-1">
+                        <a href="tel:9544207218" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-sky-600 text-white font-black uppercase tracking-widest text-sm rounded-2xl hover:bg-sky-500 transition-all shadow-[0_0_30px_rgba(14,165,233,0.4)] hover:shadow-[0_0_40px_rgba(14,165,233,0.6)] transform hover:-translate-y-1">
                             <i data-lucide="phone" class="w-5 h-5"></i> Call Now
                         </a>
                         <a href="#explore" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 bg-white/5 text-white backdrop-blur-md border border-white/10 font-bold uppercase tracking-widest text-sm rounded-2xl hover:bg-white/10 transition-all text-white">
@@ -361,7 +361,7 @@ pages.forEach(page => {
         "image": `https://www.tropishinecleaning.com/${page.heroImg}`,
         "@id": `https://www.tropishinecleaning.com/#${page.slug}`,
         "url": "https://www.tropishinecleaning.com/",
-        "telephone": "9545300508",
+        "telephone": "9544207218",
         "address": {
             "@type": "PostalAddress",
             "addressLocality": "Hillsboro Beach",

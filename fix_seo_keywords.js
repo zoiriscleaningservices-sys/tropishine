@@ -21,7 +21,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const PHONE = '(954) 530-0508';
+const PHONE = '954-420-7218';
 
 // Skip dirs that are not location silos
 const SKIP_DIRS = new Set([

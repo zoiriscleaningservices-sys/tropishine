@@ -14,7 +14,7 @@ const path = require('path');
 const ROOT     = __dirname;
 const BASE_URL = 'https://www.tropishinecleaning.com';
 const TODAY    = new Date().toISOString();
-const PHONE    = '(954) 530-0508';
+const PHONE    = '954-420-7218';
 
 // Directories that are NOT location silos — skip them
 const SKIP_DIRS = new Set([

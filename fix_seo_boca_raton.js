@@ -5,8 +5,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const PHONE = '9545300508';
-const PHONE_DISPLAY = '(954) 530-0508';
+const PHONE = '9544207218';
+const PHONE_DISPLAY = '954-420-7218';
 const BASE_URL = 'https://www.tropishinecleaning.com';
 
 const services = [
